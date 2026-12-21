@@ -1,0 +1,24 @@
+<resources>
+    <string name="app_name">Androp</string>
+    <string name="channel_name">File receiver</string>
+    <string name="notification_title">Ready to receive files</string>
+    <string name="received_toast">Received %1$s</string>
+    <string name="scan_hint">Scan with the Androp app on your phone</string>
+    <string name="address">%1$s · %2$s</string>
+    <string name="no_network">Not connected to a network</string>
+    <string name="starting">Starting…</string>
+    <string name="waiting">Waiting for files</string>
+    <string name="receiving">Receiving %1$s · %2$s</string>
+    <string name="receiving_of">Receiving %1$s · %2$s of %3$s</string>
+    <string name="received_files">Received files</string>
+    <string name="empty">Nothing here yet. On your phone, share any file and choose \"Send to TV\".</string>
+    <string name="file_meta">%1$s · %2$s</string>
+    <string name="no_app">No app on this TV can open %1$s files</string>
+    <string name="open_failed">This file can no longer be opened</string>
+    <string name="delete_file">Delete file</string>
+    <string name="remove_from_list">Remove from list only</string>
+    <string name="reset">New pairing code</string>
+    <string name="reset_title">Make a new pairing code?</string>
+    <string name="reset_message">Every phone paired with this TV will need to scan the new code.</string>
+    <string name="reset_confirm">New code</string>
+</resources>

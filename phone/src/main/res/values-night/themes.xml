@@ -1,0 +1,6 @@
+<resources>
+    <style name="Theme.Androp" parent="android:Theme.Material.NoActionBar">
+        <item name="android:colorAccent">#FF7C9CFF</item>
+        <item name="android:colorPrimary">#FF7C9CFF</item>
+    </style>
+</resources>

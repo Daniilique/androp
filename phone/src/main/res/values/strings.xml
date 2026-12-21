@@ -1,0 +1,34 @@
+<resources>
+    <string name="app_name">Androp</string>
+    <string name="share_label">Send to TV</string>
+    <string name="channel_name">Transfers</string>
+    <string name="paired_tv">Paired TV</string>
+    <string name="no_tv">No TV paired</string>
+    <string name="no_tv_hint">Open Androp on the TV and scan the code it shows.</string>
+    <string name="scan">Scan TV code</string>
+    <string name="send_files">Send files</string>
+    <string name="check">Check connection</string>
+    <string name="forget">Forget this TV</string>
+    <string name="tip">Tip: in any app, tap Share and choose \"Send to TV\".</string>
+    <string name="scanner_failed">Could not open the scanner: %1$s</string>
+    <string name="not_androp_code">That is not an Androp code. Scan the code shown by the Androp app on the TV.</string>
+    <string name="connected">Connected to %1$s</string>
+    <string name="unreachable">Can\'t reach %1$s. Check that the TV is on, Androp is installed on it, and both devices are on the same Wi-Fi.</string>
+    <string name="pairing_reset">The TV\'s pairing code was reset. Scan the new code.</string>
+    <string name="pair_first">Pair with a TV first: open Androp on the TV and scan its code.</string>
+    <string name="no_access">The app you shared from did not allow Androp to read the file.</string>
+    <string name="nothing_to_send">Nothing to send</string>
+    <string name="not_paired">No TV paired</string>
+    <string name="sending_to">Sending to %1$s…</string>
+    <string name="preparing">Preparing…</string>
+    <string name="looking_for">Connecting to %1$s…</string>
+    <string name="file_n_of_m">%1$d of %2$d · %3$s</string>
+    <string name="bytes_of">%1$s of %2$s</string>
+    <string name="send_done">Sent</string>
+    <string name="send_failed">Sending failed</string>
+    <string name="sent_with_errors">Sent %1$d of %2$d. Last error: %3$s</string>
+    <plurals name="sent">
+        <item quantity="one">Sent %1$d file to %2$s</item>
+        <item quantity="other">Sent %1$d files to %2$s</item>
+    </plurals>
+</resources>

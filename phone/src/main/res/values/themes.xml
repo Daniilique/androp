@@ -1,0 +1,8 @@
+<resources>
+    <style name="Theme.Androp" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:colorAccent">#FF3D5AFE</item>
+        <item name="android:colorPrimary">#FF3D5AFE</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar">true</item>
+    </style>
+</resources>
