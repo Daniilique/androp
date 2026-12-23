@@ -9,6 +9,12 @@ Send files from an Android phone to a Google TV / Android TV box over Wi-Fi.
   <img src="docs/tv-screen.png" alt="Androp on a TV: the pairing QR code on the left, the files received from the phone on the right" width="860">
 </p>
 
+<p align="center">
+  <img src="docs/phone-screens.png" alt="Androp on a phone: Send to TV in the Android share sheet, and the app sending the second of three files to the paired TV" width="560">
+  <br>
+  <sub>On the phone: <b>Share → Send to TV</b> from any app, and the transfer's progress in Androp.</sub>
+</p>
+
 ## Build & install
 
 ```sh
